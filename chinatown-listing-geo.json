@@ -1,0 +1,20 @@
+{
+  "Maxwell Food Centre|1 Kadayanallur Street, Singapore 069184": {
+    "name": "Maxwell Food Centre",
+    "address": "1 Kadayanallur Street, Singapore 069184",
+    "lat": 1.2803829,
+    "lon": 103.8447131
+  },
+  "Chinatown Complex Food Centre|335 Smith Street, Singapore 050335": {
+    "name": "Chinatown Complex Food Centre",
+    "address": "335 Smith Street, Singapore 050335",
+    "lat": 1.2826022,
+    "lon": 103.8428133
+  },
+  "Hong Lim Market & Food Centre|531A Upper Cross Street, Singapore 051531": {
+    "name": "Hong Lim Market & Food Centre",
+    "address": "531A Upper Cross Street, Singapore 051531",
+    "lat": 1.2852123,
+    "lon": 103.846014
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "Our Tampines Hub Hawker Centre|495 Tampines Avenue 5, Singapore 529649": {
+    "name": "Our Tampines Hub Hawker Centre",
+    "address": "495 Tampines Avenue 5, Singapore 529649",
+    "lat": 1.351561,
+    "lon": 103.9415485
+  },
+  "Tampines Round Market & Food Centre|137 Tampines Street 11, Singapore 522137": {
+    "name": "Tampines Round Market & Food Centre",
+    "address": "137 Tampines Street 11, Singapore 522137",
+    "lat": 1.3460089,
+    "lon": 103.9447983
+  },
+  "Tampines Mall \u2014 Food venues within mall|4 Tampines Central 5, Singapore 529509": {
+    "name": "Tampines Mall \u2014 Food venues within mall",
+    "address": "4 Tampines Central 5, Singapore 529509",
+    "lat": 1.3524554,
+    "lon": 103.9443688
+  },
+  "Tampines One \u2014 Food venues|10 Tampines Central 1, Singapore 529536": {
+    "name": "Tampines One \u2014 Food venues",
+    "address": "10 Tampines Central 1, Singapore 529536",
+    "lat": 1.354101,
+    "lon": 103.9453453
+  },
+  "Century Square \u2014 Food venues|2 Tampines Central 5, Singapore 529509": {
+    "name": "Century Square \u2014 Food venues",
+    "address": "2 Tampines Central 5, Singapore 529509",
+    "lat": 1.3525376,
+    "lon": 103.9438129
+  },
+  "Tampines Interchange Hawker Centre|512 Tampines Central 1, Singapore 520512": {
+    "name": "Tampines Interchange Hawker Centre",
+    "address": "512 Tampines Central 1, Singapore 520512",
+    "lat": 1.3539424,
+    "lon": 103.9427907
+  }
+}

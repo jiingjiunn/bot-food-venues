@@ -1,0 +1,36 @@
+# Hermes profile config (contains secrets)
+# config.yaml is kept but .env should never be committed
+!.gitignore
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Backup files
+*.bak
+*~
+.curator_backups/
+
+# Large data files that can be regenerated
+# (uncomment if needed)
+# merged-food.json
